@@ -63,7 +63,7 @@ Implementing theme switching logic
 Organizing reusable components
 
 🛠 Installation
-npm install
+npm install-
 npm start
 🌐 Live Demo
 
