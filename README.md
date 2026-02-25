@@ -67,7 +67,7 @@ npm install
 npm start
 🌐 Live Demo
 
-[(Add your deployed link here)](https://whimsical-macaron-626841.netlify.app/#contact)
+(https://whimsical-macaron-626841.netlify.app/#contact)
 
 📌 Future Improvements
 
